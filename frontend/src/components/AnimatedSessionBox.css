@@ -1,0 +1,176 @@
+/*
+From Uiverse.io by AmIt-DasIT - https://uiverse.io/AmIt-DasIT/weak-donkey-85
+MIT License, Copyright (c) AmIt-DasIT (AmitDas)
+*/
+
+.uiverse-session-box {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 74px;
+  width: 100%;
+  padding: 16px 18px;
+  border: 2px solid transparent;
+  outline: none;
+  border-radius: 6px;
+  background-color: rgba(13, 17, 23, 0.48);
+  backdrop-filter: blur(8px);
+  color: #f4f6fa;
+  transition: 0.3s;
+  box-shadow:
+    3px 3px 10px rgba(0, 0, 0, 1),
+    -1px -1px 6px rgba(255, 255, 255, 0.4);
+}
+
+html:not(.dark) .uiverse-session-box {
+  background-color: rgba(245, 247, 251, 0.72);
+  color: #0d1117;
+  box-shadow:
+    3px 3px 10px rgba(13, 17, 23, 0.18),
+    -2px -2px 6px rgba(255, 255, 255, 0.9);
+}
+
+.sidebar-navy .uiverse-session-box {
+  background-color: rgba(13, 17, 23, 0.85) !important;
+  color: #f4f6fa !important;
+  box-shadow:
+    3px 3px 10px rgba(0, 0, 0, 1),
+    -1px -1px 6px rgba(255, 255, 255, 0.4) !important;
+}
+
+.sidebar-navy .uiverse-session-box--interactive:hover,
+.sidebar-navy .uiverse-session-box--interactive:focus-visible {
+  box-shadow:
+    3px 3px 10px rgba(0, 0, 0, 1),
+    -1px -1px 6px rgba(255, 255, 255, 0.4),
+    inset 3px 3px 10px rgba(0, 0, 0, 1),
+    inset -1px -1px 6px rgba(255, 255, 255, 0.4) !important;
+}
+
+.sidebar-navy .uiverse-session-box--interactive:hover .uiverse-session-label,
+.sidebar-navy .uiverse-session-box--interactive:focus-visible .uiverse-session-label {
+  color: #b9ff2c;
+}
+
+.uiverse-session-box--interactive {
+  cursor: pointer;
+}
+
+.uiverse-session-box--interactive:hover,
+.uiverse-session-box--interactive:focus-visible,
+.uiverse-session-box:focus-within {
+  border: 2px solid transparent;
+  box-shadow:
+    3px 3px 10px rgba(0, 0, 0, 1),
+    -1px -1px 6px rgba(255, 255, 255, 0.4),
+    inset 3px 3px 10px rgba(0, 0, 0, 1),
+    inset -1px -1px 6px rgba(255, 255, 255, 0.4);
+}
+
+html:not(.dark) .uiverse-session-box--interactive:hover,
+html:not(.dark) .uiverse-session-box--interactive:focus-visible,
+html:not(.dark) .uiverse-session-box:focus-within {
+  box-shadow:
+    3px 3px 10px rgba(13, 17, 23, 0.18),
+    -2px -2px 6px rgba(255, 255, 255, 0.9),
+    inset 3px 3px 10px rgba(13, 17, 23, 0.16),
+    inset -2px -2px 6px rgba(255, 255, 255, 0.85);
+}
+
+.uiverse-session-box--lime {
+  background-color: #b9ff2c;
+  color: #0a0b0e !important;
+  box-shadow:
+    3px 3px 10px rgba(0, 0, 0, 1),
+    -1px -1px 6px rgba(185, 255, 44, 0.45);
+}
+
+.uiverse-session-box--lime:hover,
+.uiverse-session-box--lime:focus-visible {
+  box-shadow:
+    3px 3px 10px rgba(0, 0, 0, 1),
+    -1px -1px 6px rgba(185, 255, 44, 0.5),
+    inset 3px 3px 10px rgba(0, 0, 0, 0.45),
+    inset -1px -1px 6px rgba(255, 255, 255, 0.5);
+}
+
+.uiverse-session-box--cobalt {
+  background-color: #1e56f0;
+  color: #ffffff !important;
+}
+
+.uiverse-session-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+}
+
+.uiverse-session-text {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.uiverse-session-label {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.35;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.uiverse-session-sub {
+  font-size: 14px;
+  opacity: 0.72;
+  line-height: 1.45;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.uiverse-session-arrow {
+  font-size: 18px;
+  opacity: 0.6;
+  flex-shrink: 0;
+  transition: transform 0.3s ease, opacity 0.3s ease, color 0.3s ease;
+}
+
+.uiverse-session-box--interactive:hover .uiverse-session-label,
+.uiverse-session-box--interactive:focus-visible .uiverse-session-label {
+  transform: translateY(-4px);
+}
+
+.uiverse-session-box--interactive:hover .uiverse-session-sub,
+.uiverse-session-box--interactive:focus-visible .uiverse-session-sub {
+  transform: translateY(1px);
+  opacity: 0.96;
+}
+
+.uiverse-session-box--interactive:hover .uiverse-session-arrow,
+.uiverse-session-box--interactive:focus-visible .uiverse-session-arrow {
+  transform: translateX(4px);
+  opacity: 1;
+}
+
+html.dark .uiverse-session-box--interactive:not(.uiverse-session-box--lime):hover .uiverse-session-label,
+html.dark .uiverse-session-box--interactive:not(.uiverse-session-box--lime):focus-visible .uiverse-session-label {
+  color: #b9ff2c;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .uiverse-session-box,
+  .uiverse-session-label,
+  .uiverse-session-sub,
+  .uiverse-session-arrow {
+    transition: none;
+  }
+  .uiverse-session-box--interactive:hover .uiverse-session-label,
+  .uiverse-session-box--interactive:focus-visible .uiverse-session-label,
+  .uiverse-session-box--interactive:hover .uiverse-session-sub,
+  .uiverse-session-box--interactive:focus-visible .uiverse-session-sub,
+  .uiverse-session-box--interactive:hover .uiverse-session-arrow,
+  .uiverse-session-box--interactive:focus-visible .uiverse-session-arrow {
+    transform: none;
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "app": {
+    "name": "Maturity Builder",
+    "tagline": "Say it better. Feel it better. Do it better.",
+    "notTherapistTitle": "A quick note before you start",
+    "notTherapist": "This app gives everyday tips for talking and handling feelings. It is not a doctor or a therapist.",
+    "aiPrivacy": "Words you type in AI helpers go to an AI service to make a reply. We do not save them.",
+    "gotIt": "Okay, got it",
+    "back": "Back",
+    "loading": "Thinking...",
+    "copied": "Copied"
+  },
+  "nav": {
+    "home": "Home",
+    "today": "Today",
+    "journal": "Journal",
+    "help": "Help"
+  },
+  "home": {
+    "title": "How are you feeling right now?",
+    "message": "I need to send a message",
+    "messageSub": "Make a reply calm and clear",
+    "angry": "I'm angry",
+    "angrySub": "Cool down before you hit send",
+    "sad": "I'm sad or heartbroken",
+    "sadSub": "Talk it out or wait out an urge",
+    "about": "I'm about to do something",
+    "aboutSub": "Check 4 quick questions first",
+    "mistake": "I made a mistake",
+    "mistakeSub": "Find what you can still fix",
+    "todayRow": "Today's lesson",
+    "day": "Day {{num}}"
+  },
+  "rewrite": {
+    "title": "Say it better",
+    "who": "Who is it for?",
+    "boss": "Boss",
+    "parent": "Parents",
+    "friend": "Friend",
+    "partner": "Partner",
+    "other": "Someone else",
+    "placeholder": "Type what you want to say",
+    "button": "Make it better",
+    "result": "Better version",
+    "why": "What changed",
+    "phraseBankTitle": "Quick phrase bank",
+    "phraseBankHint": "Tap a card to copy it or load it into the box to edit.",
+    "edit": "Edit",
+    "phrases": [
+      {
+        "id": "say-no",
+        "title": "Say no kindly",
+        "value": "I won't be able to help with this today, sorry."
+      },
+      {
+        "id": "need-time",
+        "title": "Ask for time",
+        "value": "Let me check my work and get back to you in an hour."
+      },
+      {
+        "id": "pause-fight",
+        "title": "Pause an argument",
+        "value": "I'm upset right now. Can we talk after 20 minutes?"
+      },
+      {
+        "id": "clean-sorry",
+        "title": "Clean sorry",
+        "value": "I'm sorry I spoke harshly earlier. That wasn't fair."
+      }
+    ]
+  },
+  "cool": {
+    "title": "Cool down an angry text",
+    "subtitle": "Pause first, or see how your message may sound.",
+    "placeholder": "Paste or type the angry message here",
+    "button": "Cool it down",
+    "pauseTitle": "Take 10 minutes first",
+    "pauseHint": "Breathe in slowly... and out.",
+    "stillAngry": "I still want to check it",
+    "doneWaiting": "I feel calmer now",
+    "howItSounds": "How it may sound to them",
+    "tip": "One small tip"
+  },
+  "support": {
+    "title": "Feel it better",
+    "moodPrompt": "What feels closest right now?",
+    "moods": {
+      "sad": "Sad",
+      "empty": "Empty",
+      "angry": "Angry",
+      "missing_them": "Missing them",
+      "embarrassed": "Embarrassed"
+    },
+    "tabs": {
+      "chat": "Talk it out",
+      "unsent": "Don't send",
+      "urge": "Urge timer",
+      "guide": "30-min guide",
+      "path": "7-day path"
+    },
+    "chatPlaceholder": "Tell me what happened...",
+    "chatSend": "Send",
+    "chatEmpty": "You can write in Malayalam, Manglish, or English. Nothing here is saved on our server.",
+    "unsentHint": "Stays only in this browser. Nothing goes anywhere unless you tap Make it calmer.",
+    "unsentPlaceholder": "Write everything you wish you could send...",
+    "makeCalmer": "Make it calmer",
+    "savePrivate": "Save to Journal",
+    "savedNote": "Saved privately in your Journal.",
+    "urgeTitle": "Wait out the urge",
+    "urgeSubtitle": "An urge to text or check usually fades after 10 minutes.",
+    "urgeStart": "Start 10-minute timer",
+    "guideTitle": "First 30 minutes",
+    "guideSteps": [
+      "Drink one glass of water slowly.",
+      "Put your phone in another room or face down for 10 minutes.",
+      "Take 5 slow breaths. Longer out than in.",
+      "Do not send any big message tonight.",
+      "Eat something simple or wash your face with cool water."
+    ],
+    "pathTitle": "7-day healing path",
+    "pathSwipeHint": "Swipe or use the arrows to move through the 7 days.",
+    "pathPrev": "Previous day",
+    "pathNext": "Next day",
+    "pathActions": [
+      "Open 30-min guide",
+      "Start Urge timer",
+      "Open Don't send box",
+      "Talk it out",
+      "Start 10-min timer",
+      "Open Journal",
+      "See Today's lesson"
+    ],
+    "pathDays": [
+      {
+        "day": 1,
+        "title": "Just get through today",
+        "detail": "Eat, drink water, and rest. No big decisions."
+      },
+      {
+        "day": 2,
+        "title": "Mute, don't check",
+        "detail": "Take a break from their status and old chats."
+      },
+      {
+        "day": 3,
+        "title": "Write it out",
+        "detail": "Use the Don't send box instead of texting them."
+      },
+      {
+        "day": 4,
+        "title": "Talk to one safe person",
+        "detail": "Call a friend or family member for 5 minutes."
+      },
+      {
+        "day": 5,
+        "title": "Move your body",
+        "detail": "Go for a short 15-minute walk outside."
+      },
+      {
+        "day": 6,
+        "title": "Notice one good thing",
+        "detail": "Write one small thing that felt okay today."
+      },
+      {
+        "day": 7,
+        "title": "Look forward gently",
+        "detail": "Pick one small routine you want to keep next week."
+      }
+    ]
+  },
+  "decide": {
+    "title": "Think before you act",
+    "planLabel": "What are you about to do?",
+    "planPlaceholder": "Example: Quit my job tonight, or reply angrily...",
+    "q1": "1. Will I be okay with this tomorrow? In a week? In a year?",
+    "q2": "2. Who could get hurt or affected?",
+    "q3": "3. Do I want this, or am I doing it because someone pushed me, or to show off?",
+    "q4": "4. What is the worst thing that can realistically happen? Can I handle it?",
+    "answerPlaceholder": "Short answer...",
+    "button": "Check my plan",
+    "risk": {
+      "low": "Looks fairly safe",
+      "medium": "Pause and think twice",
+      "high": "High risk — please stop and talk to someone"
+    },
+    "wrongTitle": "What could go wrong",
+    "saferTitle": "A safer way",
+    "rememberTitle": "Keep this line in mind"
+  },
+  "recover": {
+    "title": "I made a mistake",
+    "subtitle": "A mistake does not make you a bad person.",
+    "pausePrompt": "Want a calm 1-minute pause before writing?",
+    "startPause": "Pause 1 minute",
+    "skipPause": "Write right away",
+    "placeholder": "Tell me what happened...",
+    "button": "Help me fix this",
+    "canFix": "What you can still fix",
+    "cannotFix": "What you may need to accept",
+    "nextTime": "Small habits for next time",
+    "apology": "Clean apology draft"
+  },
+  "lesson": {
+    "today": "Today's lesson",
+    "streak": "{{count}} day streak",
+    "trackLabel": "Topic",
+    "tracks": {
+      "communication": "Talking clearly",
+      "anger": "Handling anger",
+      "emotions": "Hard feelings",
+      "work": "Work & study",
+      "relationships": "Relationships",
+      "actions": "Smart choices"
+    },
+    "avoid": "Instead of this",
+    "tryThis": "Try this",
+    "todayTask": "Today's small task",
+    "reflectionPlaceholder": "Optional: write one short note for yourself",
+    "finishedTitle": "You finished this topic!",
+    "finishedBody": "Pick another topic above to keep going.",
+    "savedFeedback": "Saved. See you tomorrow!"
+  },
+  "journal": {
+    "title": "Private journal",
+    "privacy": "Saved only on this phone or browser. Never sent anywhere.",
+    "placeholder": "Write a thought, or something you chose not to send...",
+    "empty": "No notes yet. Write one above whenever you want.",
+    "deleteOne": "Delete",
+    "deleteAll": "Delete everything",
+    "confirmDeleteAll": "Delete all saved notes from this browser? This cannot be undone."
+  },
+  "help": {
+    "now": "Need help right now?",
+    "intro": "If things feel too heavy, please talk to someone right now.",
+    "call": "Call {{number}}",
+    "alt": "Also available: {{alt}}",
+    "lastChecked": "Numbers checked on {{date}}",
+    "privacyTitle": "Your privacy",
+    "privacyBody": "We do not save what you write in Rewrite, Cool, Support, Decide, or Recover. Your Journal stays only in this browser.",
+    "comfortTitle": "My comfort people",
+    "comfortSubtitle": "Save trusted friends or family here (stored only in this browser) for quick reach-out.",
+    "comfortName": "Name",
+    "comfortNamePlaceholder": "Example: Amma or Rahul",
+    "comfortPhone": "Phone number",
+    "comfortPhonePlaceholder": "+91 98...",
+    "comfortInsta": "Instagram ID",
+    "comfortInstaPlaceholder": "@username",
+    "comfortEmail": "Email ID",
+    "comfortEmailPlaceholder": "friend@example.com",
+    "comfortAdd": "Add comfort person",
+    "comfortEmpty": "No comfort people saved yet. Add someone you trust above.",
+    "comfortError": "Please enter a name and at least one phone, Instagram ID, or email.",
+    "comfortCall": "Call",
+    "comfortInstaBtn": "Instagram",
+    "comfortMailBtn": "Email",
+    "comfortRemove": "Remove"
+  },
+  "common": {
+    "copy": "Copy",
+    "save": "Save",
+    "cancel": "Cancel"
+  },
+  "pause": {
+    "button": "Wait 10 minutes",
+    "label": "Wait timer"
+  },
+  "unsent": {
+    "title": "Write it here. Don't send it."
+  },
+  "task": {
+    "done": "I did it",
+    "tried": "I tried",
+    "skip": "Not today"
+  },
+  "error": {
+    "generic": "Something went wrong. Please try again.",
+    "emptyInput": "Please type a few words first.",
+    "rateLimited": "Too many requests right now. Please wait a minute and try again."
+  },
+  "auth": {
+    "loginTab": "Log in",
+    "signupTab": "Sign up",
+    "welcomeTitle": "Calm words and steady choices, every day.",
+    "welcomeSub": "Sign in with your email to keep your daily streak, or continue without an account.",
+    "nameLabel": "Your name (optional)",
+    "namePlaceholder": "Example: Anu",
+    "emailLabel": "Email address",
+    "emailPlaceholder": "you@example.com",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "At least 6 characters",
+    "loginBtn": "Log in with email",
+    "signupBtn": "Create account",
+    "guestBtn": "Continue without account",
+    "orDivider": "or",
+    "signedInAs": "Signed in as {{name}}",
+    "guestBadge": "Guest mode",
+    "signOut": "Log out",
+    "signIn": "Log in",
+    "featuresTitle": "What helps you inside",
+    "features": [
+      {
+        "title": "Say it better",
+        "desc": "Calm an angry draft, rewrite messages for your boss, family, or partner, and pick ready-made phrases."
+      },
+      {
+        "title": "Feel it better",
+        "desc": "Wait out strong urges with the 10-minute Pause Ring, vent safely without sending, or walk a 7-day path."
+      },
+      {
+        "title": "Do it better",
+        "desc": "Check 4 quick questions before a big step, recover cleanly from a mistake, and build one small daily habit."
+      }
+    ],
+    "errors": {
+      "email_exists": "This email already has an account. Try logging in.",
+      "invalid_credentials": "Wrong email or password. Please try again.",
+      "invalid_email": "Please enter a valid email address.",
+      "short_password": "Password must be at least 6 characters."
+    }
+  }
+}

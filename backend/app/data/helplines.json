@@ -1,0 +1,8 @@
+{
+  "emergency": { "name": "Emergency", "number": "112" },
+  "list": [
+    { "name": "Tele-MANAS (free, 24x7, many languages)", "number": "14416", "alt": "1-800-891-4416" },
+    { "name": "DISHA (Kerala health helpline)", "number": "1056" }
+  ],
+  "last_checked": "2026-11-28"
+}

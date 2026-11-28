@@ -1,0 +1,812 @@
+[
+  {
+    "track": "communication",
+    "day_no": 1,
+    "texts": {
+      "en": {
+        "title": "Listen fully before replying",
+        "lesson": "When someone is talking, we often prepare our answer instead of listening. Wait until they finish before you reply.",
+        "bad_example": "Wait, wait, you didn't even hear my side!",
+        "better_example": "Tell me everything first. Then I will share my side.",
+        "task": "In one chat or call today, let the other person finish before you reply."
+      },
+      "ml-Latn": {
+        "title": "Muzhuwan kettittu reply cheyyu",
+        "lesson": "Oral samsarikkumbol nammal avaru parayunnathu kelkkanam. Avaru paranju theerunnathu vare wait cheyyu.",
+        "bad_example": "Nirthu, njan parayunnathu aadyam kelu!",
+        "better_example": "Nee aadyam muzhuwan parayu. Athinu shesham njan parayam.",
+        "task": "Innu oru chat-ilo call-ilo, mattu oral paranju theernnathinu shesham mathram reply cheyyu."
+      },
+      "ml": {
+        "title": "മുഴുവൻ കേട്ടതിനു ശേഷം മറുപടി പറയൂ",
+        "lesson": "മറ്റൊരാൾ സംസാരിക്കുമ്പോൾ നമ്മൾ പെട്ടെന്ന് മറുപടി പറയാൻ തിരക്കുകൂട്ടാറുണ്ട്. അവർ പറഞ്ഞു തീരുന്നത് വരെ കാത്തിരിക്കൂ.",
+        "bad_example": "നിൽക്കൂ, ഞാൻ പറയുന്നത് ആദ്യം കേൾക്കൂ!",
+        "better_example": "നീ ആദ്യം മുഴുവൻ പറയൂ. അതിനുശേഷം ഞാൻ എന്റെ ഭാഗം പറയാം.",
+        "task": "ഇന്ന് ഒരു സംസാരത്തിൽ, മറ്റേ ആൾ പറഞ്ഞു തീർന്നതിനു ശേഷം മാത്രം മറുപടി പറയൂ."
+      }
+    }
+  },
+  {
+    "track": "communication",
+    "day_no": 2,
+    "texts": {
+      "en": {
+        "title": "Say no without being rude",
+        "lesson": "You can refuse a request without sounding harsh or making up a fake excuse. Short and polite is enough.",
+        "bad_example": "Why do you always ask me? Go ask someone else.",
+        "better_example": "I won't be able to help with this today, sorry.",
+        "task": "Practise one polite 'no' line on a small request today."
+      },
+      "ml-Latn": {
+        "title": "Deshyam illathe 'no' parayan padikkam",
+        "lesson": "Nammalkku pattatha oru karyam parayumbo kallam parayanda, deshyappedanda. Cheruthayi polite aayi paranjal mathi.",
+        "bad_example": "Enthina eppozhum ennodu chodikkunne? Veroralodu chodikku.",
+        "better_example": "Enikku innu ithu cheyyan pattilla, sorry.",
+        "task": "Innu oru cheriya karyathinu polite aayi 'no' parayan try cheyyu."
+      },
+      "ml": {
+        "title": "ദേഷ്യമില്ലാതെ 'പറ്റില്ല' എന്ന് പറയാം",
+        "lesson": "നമുക്ക് പറ്റാത്ത ഒരു കാര്യം പറയുമ്പോൾ കള്ളം പറയേണ്ടതില്ല, ദേഷ്യപ്പെടേണ്ടതുമില്ല. ലളിതമായും മര്യാദയോടും പറഞ്ഞാൽ മതി.",
+        "bad_example": "എന്തിനാ എപ്പോഴും എന്നോട് ചോദിക്കുന്നത്? വേറെ ആരോടെങ്കിലും ചോദിക്ക്.",
+        "better_example": "എനിക്ക് ഇന്ന് ഇത് ചെയ്യാൻ പറ്റില്ല, ക്ഷമിക്കണം.",
+        "task": "ഇന്ന് ഒരു ചെറിയ കാര്യത്തിന് മര്യാദയോടെ 'പറ്റില്ല' എന്ന് പറയാൻ ശ്രമിക്കൂ."
+      }
+    }
+  },
+  {
+    "track": "communication",
+    "day_no": 3,
+    "texts": {
+      "en": {
+        "title": "Ask instead of assuming",
+        "lesson": "When a reply is short, our mind fills in the worst story. Ask a simple question instead of guessing.",
+        "bad_example": "Oh, so you are ignoring me now? Fine.",
+        "better_example": "Hey, are you busy right now? We can talk later.",
+        "task": "Ask one calm question today instead of guessing what someone meant."
+      },
+      "ml-Latn": {
+        "title": "Oohichu parayathe chodichu nokku",
+        "lesson": "Oralude reply cheruthayal nammal udane thettayi oohikkum. Oohikkunnathinu pakaram nerittu chodikku.",
+        "bad_example": "Oh, enne ignore cheyyuvaano? Sheriyanu.",
+        "better_example": "Hey, ippol busy aano? Pinne samsarikkam.",
+        "task": "Innu oralude manassil enthanu ennu oohikkathe oru cheriya question chodikku."
+      },
+      "ml": {
+        "title": "ഊഹിക്കാതെ ചോദിച്ചു നോക്കൂ",
+        "lesson": "ഒരാളുടെ മറുപടി ചെറുതായാൽ നമ്മൾ ഉടനെ മോശമായി ഊഹിക്കും. ഊഹിക്കുന്നതിന് പകരം ലളിതമായി ചോദിക്കൂ.",
+        "bad_example": "ഓ, എന്നെ അവഗണിക്കുകയാണല്ലേ? ശരി.",
+        "better_example": "ഹേയ്, ഇപ്പോൾ തിരക്കിലാണോ? നമുക്ക് പിന്നെ സംസാരിക്കാം.",
+        "task": "ഇന്ന് ഒരാൾ എന്താണ് ഉദ്ദേശിച്ചതെന്ന് ഊഹിക്കാതെ നേരെ ഒരു ചോദ്യം ചോദിക്കൂ."
+      }
+    }
+  },
+  {
+    "track": "communication",
+    "day_no": 4,
+    "texts": {
+      "en": {
+        "title": "Say how you feel, not what they are",
+        "lesson": "Saying 'you never care' starts a fight. Saying 'I felt lonely' opens a real talk.",
+        "bad_example": "You are so selfish. You never think about me.",
+        "better_example": "I felt hurt when our plan got cancelled.",
+        "task": "In one talk today, start with 'I felt...' instead of 'You always...'."
+      },
+      "ml-Latn": {
+        "title": "Avare kutham parayathe ninte vishamam parayu",
+        "lesson": "'Ni eppozhum inganeyanu' ennu paranjal vazhakku aakum. 'Enikku vishamam aayi' ennu paranjal avaru kelkkum.",
+        "bad_example": "Ni oru swartham aanu. Ninakku enne patti oru chinthayum illa.",
+        "better_example": "Nammude plan cancel aayappol enikku vishamam thonni.",
+        "task": "Innu oru samsarathil 'Ni eppozhum...' ennu parayathe 'Enikku thonni...' ennu thudangu."
+      },
+      "ml": {
+        "title": "അവരെ കുറ്റം പറയാതെ നിങ്ങളുടെ വിഷമം പറയൂ",
+        "lesson": "'നീ എപ്പോഴും ഇങ്ങനെയാണ്' എന്ന് പറഞ്ഞാൽ വഴക്കാകും. 'എനിക്ക് വിഷമമായി' എന്ന് പറഞ്ഞാൽ അവർ കേൾക്കും.",
+        "bad_example": "നീ വളരെ സ്വാർത്ഥനാണ്. നിനക്ക് എന്നെക്കുറിച്ച് ഒരു ചിന്തയുമില്ല.",
+        "better_example": "നമ്മുടെ പ്ലാൻ മാറ്റിവെച്ചപ്പോൾ എനിക്ക് വിഷമം തോന്നി.",
+        "task": "ഇന്ന് ഒരു സംസാരത്തിൽ 'നീ എപ്പോഴും...' എന്നതിന് പകരം 'എനിക്ക് തോന്നി...' എന്ന് തുടങ്ങൂ."
+      }
+    }
+  },
+  {
+    "track": "communication",
+    "day_no": 5,
+    "texts": {
+      "en": {
+        "title": "Keep requests short and clear",
+        "lesson": "Long messages hide your main point. Say what you need in two clear lines.",
+        "bad_example": "I was just wondering if maybe you had a moment, sorry to bother, could you possibly...",
+        "better_example": "Hi, can you send the file before 5 pm today?",
+        "task": "Send one short, clear message today without over-explaining."
+      },
+      "ml-Latn": {
+        "title": "Chodyam cheruthum vyakthavum aakku",
+        "lesson": "Valiya message ayachal main karyam manasilavilla. Randu variyil karyam parayu.",
+        "bad_example": "Sorry shalyam cheyyunnenkil, oru samayam kittumenkil aa karyam onnu nokkamo ennu...",
+        "better_example": "Hi, innu 5 manikku munpu aa file ayakkamo?",
+        "task": "Innu oru message valichuneettathe randu variyil vyakthamayi ayakku."
+      },
+      "ml": {
+        "title": "ആവശ്യങ്ങൾ ചുരുക്കി വ്യക്തമായി പറയൂ",
+        "lesson": "വലിയ മെസ്സേജുകളിൽ പ്രധാന കാര്യം മറഞ്ഞുപോകും. നിങ്ങൾക്ക് വേണ്ടത് രണ്ടു വരിയിൽ വ്യക്തമായി പറയൂ.",
+        "bad_example": "ശല്യപ്പെടുത്തുകയാണെങ്കിൽ ക്ഷമിക്കണം, നിങ്ങൾക്ക് സമയം കിട്ടുമെങ്കിൽ ഒരുപക്ഷേ ആ കാര്യം...",
+        "better_example": "ഹായ്, ഇന്ന് 5 മണിക്ക് മുമ്പ് ആ ഫയൽ അയക്കാമോ?",
+        "task": "ഇന്ന് ഒരു മെസ്സേജ് നീട്ടിവലിക്കാതെ ചുരുക്കി വ്യക്തമായി അയക്കൂ."
+      }
+    }
+  },
+  {
+    "track": "anger",
+    "day_no": 1,
+    "texts": {
+      "en": {
+        "title": "Wait before you reply",
+        "lesson": "Your first reaction is usually the angriest one. Wait 10 minutes and the same message sounds very different.",
+        "bad_example": "Why did you do this? You have no sense.",
+        "better_example": "I didn't expect that. Can we talk about it?",
+        "task": "Today, wait 10 minutes before replying to one message that annoys you."
+      },
+      "ml-Latn": {
+        "title": "Reply cheyyunnathinu munpu onnu wait cheyyu",
+        "lesson": "Aadyam thonnunna deshyam aanu ettavum valuthu. 10 minute wait cheythal athe message veroru reethiyil thonnum.",
+        "bad_example": "Ni enthina ingane cheythe? Ninakku vivaram illa.",
+        "better_example": "Njan athu pratheekshichilla. Namukku onnu samsarikkamo?",
+        "task": "Innu ninne deshyam pidippikkunna oru message-nu reply cheyyunnathinu munpu 10 minute wait cheyyu."
+      },
+      "ml": {
+        "title": "മറുപടി പറയുന്നതിനു മുമ്പ് ഒന്നു കാത്തിരിക്കൂ",
+        "lesson": "ആദ്യം തോന്നുന്ന ദേഷ്യമാണ് ഏറ്റവും വലുത്. 10 മിനിറ്റ് കാത്തിരുന്നാൽ അതേ മെസ്സേജ് വേറെ രീതിയിൽ തോന്നും.",
+        "bad_example": "നീ എന്തിനാ ഇങ്ങനെ ചെയ്തത്? നിനക്ക് വിവരമില്ല.",
+        "better_example": "ഞാൻ അത് പ്രതീക്ഷിച്ചില്ല. നമുക്ക് ഒന്ന് സംസാരിക്കാമോ?",
+        "task": "ഇന്ന് നിങ്ങളെ ദേഷ്യം പിടിപ്പിക്കുന്ന ഒരു മെസ്സേജിന് മറുപടി പറയുന്നതിനു മുമ്പ് 10 മിനിറ്റ് കാത്തിരിക്കൂ."
+      }
+    }
+  },
+  {
+    "track": "anger",
+    "day_no": 2,
+    "texts": {
+      "en": {
+        "title": "Cool down your body first",
+        "lesson": "When you are angry, your heart beats fast and your hands shake. Drink cold water or walk before talking.",
+        "bad_example": "Let's finish this fight right now!",
+        "better_example": "I'm too upset to talk right now. Let's talk in 20 minutes.",
+        "task": "Next time you feel hot with anger, drink a glass of water before saying anything."
+      },
+      "ml-Latn": {
+        "title": "Aadyam shareeram thanuppikku",
+        "lesson": "Deshyam varumbol nenju idikkum. Samsarikkunnathinu munpu oru glass vellam kudikkuka allenkil onnu nadakkuka.",
+        "bad_example": "Ippol thanne ithu theerkanam!",
+        "better_example": "Enikku ippol nalla deshyam und. 20 minute kazhinju samsarikkam.",
+        "task": "Deshyam varumbo onnum parayathe aadyam oru glass vellam kudikku."
+      },
+      "ml": {
+        "title": "ആദ്യം ശരീരം ശാന്തമാക്കൂ",
+        "lesson": "ദേഷ്യം വരുമ്പോൾ നെഞ്ചിടിപ്പ് കൂടും. സംസാരിക്കുന്നതിനു മുമ്പ് ഒരു ഗ്ലാസ് വെള്ളം കുടിക്കുകയോ അല്പം നടക്കുകയോ ചെയ്യൂ.",
+        "bad_example": "ഇപ്പോൾ തന്നെ ഇതിനൊരു തീരുമാനമുണ്ടാക്കണം!",
+        "better_example": "എനിക്ക് ഇപ്പോൾ നല്ല ദേഷ്യമുണ്ട്. 20 മിനിറ്റ് കഴിഞ്ഞു സംസാരിക്കാം.",
+        "task": "അടുത്ത തവണ ദേഷ്യം വരുമ്പോൾ ഒന്നും പറയുന്നതിനു മുമ്പ് ഒരു ഗ്ലാസ് വെള്ളം കുടിക്കൂ."
+      }
+    }
+  },
+  {
+    "track": "anger",
+    "day_no": 3,
+    "texts": {
+      "en": {
+        "title": "Write it, don't send it",
+        "lesson": "Typing out your anger helps get it out of your head. Leaving it unsent saves your relationship.",
+        "bad_example": "Sending a 10-line angry paragraph at midnight.",
+        "better_example": "Writing it in the 'Don't send that' box and sleeping on it.",
+        "task": "If something upsets you today, write it in your private notes instead of sending."
+      },
+      "ml-Latn": {
+        "title": "Ezhuthu, pakshe ayakkanda",
+        "lesson": "Deshyam manassil ninnu pokan ezhuthi nokkunathu nallathanu. Pakshe ayakkathirunnal pinneedulla khedam ozhivakkam.",
+        "bad_example": "Rathri 12 manikku valiya deshya message ayakkunnathu.",
+        "better_example": "Notes-il ezhuthi vechittu rathri uranguka.",
+        "task": "Innu enthenkilum deshyam vannal, message ayakkunnathinu pakaram private notes-il ezhuthi vekku."
+      },
+      "ml": {
+        "title": "എഴുതൂ, പക്ഷേ അയക്കേണ്ട",
+        "lesson": "ദേഷ്യം മനസ്സിൽ നിന്ന് പോകാൻ എഴുതി നോക്കുന്നത് നല്ലതാണ്. പക്ഷേ അത് അയക്കാതിരുന്നാൽ പിന്നീടുള്ള സങ്കടം ഒഴിവാക്കാം.",
+        "bad_example": "രാത്രി വൈകി വലിയ ദേഷ്യമുള്ള മെസ്സേജ് അയക്കുന്നത്.",
+        "better_example": "സ്വകാര്യ നോട്ടിൽ എഴുതിവെച്ച് ഉറങ്ങുക.",
+        "task": "ഇന്ന് എന്തെങ്കിലും ദേഷ്യം വന്നാൽ അത് അയക്കുന്നതിനു പകരം സ്വകാര്യ നോട്ടിൽ എഴുതി വെക്കൂ."
+      }
+    }
+  },
+  {
+    "track": "anger",
+    "day_no": 4,
+    "texts": {
+      "en": {
+        "title": "Separate the mistake from the person",
+        "lesson": "Someone made a mistake today. That doesn't mean they are a bad person forever.",
+        "bad_example": "You are useless. You ruin everything.",
+        "better_example": "This part didn't go well. Let's fix it together.",
+        "task": "Notice if you call someone a bad label when upset. Talk only about the action."
+      },
+      "ml-Latn": {
+        "title": "Thettineyum aaleyum verthirichu kaanu",
+        "lesson": "Oral oru thettu cheythu ennu vechu avaru muzhuvan mosham aalla. Cheytha karyathe patti mathram parayu.",
+        "bad_example": "Ninakku onnum cheyyan ariyilla. Ellam kulamakki.",
+        "better_example": "Ee karyam sheriyayilla. Namukku ithu nannakkam.",
+        "task": "Deshyam varumbo aaleyum vilikkathe cheytha karyathe patti mathram samsarikkuka."
+      },
+      "ml": {
+        "title": "തെറ്റിനെയും ആളെയും വേർതിരിച്ചു കാണൂ",
+        "lesson": "ഒരാൾ ഒരു തെറ്റ് ചെയ്തു എന്നതുകൊണ്ട് അവർ മോശം ആളാകുന്നില്ല. ചെയ്ത കാര്യത്തെക്കുറിച്ച് മാത്രം സംസാരിക്കൂ.",
+        "bad_example": "നിനക്ക് ഒന്നിനും കൊള്ളില്ല. എല്ലാം കുളമാക്കി.",
+        "better_example": "ഈ ഭാഗം ശരിയായില്ല. നമുക്ക് ഇത് ശരിയാക്കാം.",
+        "task": "ദേഷ്യം വരുമ്പോൾ ആളെ കുറ്റം പറയാതെ ചെയ്ത കാര്യത്തെക്കുറിച്ച് മാത്രം പറയൂ."
+      }
+    }
+  },
+  {
+    "track": "anger",
+    "day_no": 5,
+    "texts": {
+      "en": {
+        "title": "Walk away from a loop",
+        "lesson": "Some arguments repeat the same point 10 times. Nothing gets solved when both voices are loud.",
+        "bad_example": "No, you listen to me! I will prove I am right!",
+        "better_example": "We are going in circles. Let's pause and talk tomorrow.",
+        "task": "If a talk starts going in circles today, suggest a break kindly."
+      },
+      "ml-Latn": {
+        "title": "Ore vazhakkil ninnu maari nilkku",
+        "lesson": "Ore karyam 10 pravashyam paranjal oru prayojanavum illa. Randu perkkum deshyam ullappol onnum sheri aavilla.",
+        "bad_example": "Alla, njan parayunnathanu sheri! Nee kelu!",
+        "better_example": "Nammal ore karyam thanne parayuvanu. Naale samsarikkam.",
+        "task": "Innu oru samsaram vazhakkilekku pokunnu ennu thonniyal snehathode oru break parayu."
+      },
+      "ml": {
+        "title": "ഒരേ വഴക്കിൽ നിന്ന് മാറി നിൽക്കൂ",
+        "lesson": "ഒരേ കാര്യം പത്തു തവണ പറഞ്ഞിട്ട് കാര്യമില്ല. രണ്ടുപേർക്കും ദേഷ്യമുള്ളപ്പോൾ ഒന്നും ശരിയാകില്ല.",
+        "bad_example": "അല്ല, ഞാൻ പറയുന്നതാണ് ശരി! നീ കേൾക്ക്!",
+        "better_example": "നമ്മൾ ഒരേ കാര്യം തന്നെയാണ് പറയുന്നത്. നമുക്ക് നാളെ സംസാരിക്കാം.",
+        "task": "ഇന്ന് ഒരു സംസാരം വഴക്കിലേക്ക് പോകുന്നു എന്ന് തോന്നിയാൽ മാന്യമായി ഒരു ഇടവേള എടുക്കൂ."
+      }
+    }
+  },
+  {
+    "track": "emotions",
+    "day_no": 1,
+    "texts": {
+      "en": {
+        "title": "Name what you feel",
+        "lesson": "Saying 'I feel bad' is vague. Naming it as 'lonely', 'tired', or 'hurt' helps your brain calm down.",
+        "bad_example": "I don't know, everything just sucks.",
+        "better_example": "I feel left out and tired today.",
+        "task": "Check in with yourself once today and name the exact feeling in one word."
+      },
+      "ml-Latn": {
+        "title": "Manassil ullathinu oru peru idu",
+        "lesson": "'Ente mood sheri alla' ennathinu pakaram 'enikku ksheenam aanu' allenkil 'vishamam aanu' ennu parayunnathu manassinu aashwasam tharum.",
+        "bad_example": "Ariyilla, ellam veruppanu.",
+        "better_example": "Enikku innu ottappedal poleyum ksheenavum thonnunnu.",
+        "task": "Innu oru thavana ninte manassile vishamam oru vaakkil peru idu."
+      },
+      "ml": {
+        "title": "മനസ്സിലുള്ള വികാരത്തിന് ഒരു പേര് നൽകൂ",
+        "lesson": "'ഒരു സുഖമില്ല' എന്ന് പറയുന്നതിനേക്കാൾ 'എനിക്ക് ക്ഷീണമാണ്' അല്ലെങ്കിൽ 'സങ്കടമാണ്' എന്ന് തിരിച്ചറിയുന്നത് മനസ്സിന് ആശ്വാസം നൽകും.",
+        "bad_example": "അറിയില്ല, എല്ലാം ഒരു വല്ലാത്ത അവസ്ഥയാണ്.",
+        "better_example": "എനിക്ക് ഇന്ന് ക്ഷീണവും ഒറ്റപ്പെടലും തോന്നുന്നു.",
+        "task": "ഇന്ന് ഒരിക്കലെങ്കിലും നിങ്ങളുടെ ഉള്ളിലെ വികാരം ഏതാണെന്ന് ഒറ്റ വാക്കിൽ തിരിച്ചറിയൂ."
+      }
+    }
+  },
+  {
+    "track": "emotions",
+    "day_no": 2,
+    "texts": {
+      "en": {
+        "title": "Let sadness stay for 10 minutes",
+        "lesson": "Fighting sadness makes it louder. Sitting quietly with it for 10 minutes lets the wave pass.",
+        "bad_example": "I must stop crying right now or I am weak.",
+        "better_example": "It hurts right now, and that is okay for a bit.",
+        "task": "If you feel heavy today, give yourself 10 quiet minutes without fixing anything."
+      },
+      "ml-Latn": {
+        "title": "Vishamam 10 minute irikkatte",
+        "lesson": "Vishamathe thadayan nokkumbol athu koodum. 10 minute shanthamayi irunnal athu kurayum.",
+        "bad_example": "Njan karayaruthu, karayunnathu mosham aanu.",
+        "better_example": "Ippol vishamam und, athu swabhavikam aanu.",
+        "task": "Innu manassu bharam aayi thonniyal 10 minute shanthamayi irikku."
+      },
+      "ml": {
+        "title": "സങ്കടം 10 മിനിറ്റ് ഇരിക്കട്ടെ",
+        "lesson": "സങ്കടത്തെ അടിച്ചമർത്താൻ നോക്കുമ്പോൾ അത് കൂടും. 10 മിനിറ്റ് ശാന്തമായി ഇരുന്നാൽ ആ തിരമാല പതുക്കെ കുറയും.",
+        "bad_example": "ഞാൻ കരയരുത്, കരയുന്നത് മോശമാണ്.",
+        "better_example": "ഇപ്പോൾ വേദനയുണ്ട്, അത് സ്വാഭാവികമാണ്.",
+        "task": "ഇന്ന് മനസ്സിന് ഭാരം തോന്നിയാൽ ഒന്നും ചെയ്യാതെ 10 മിനിറ്റ് ശാന്തമായി ഇരിക്കൂ."
+      }
+    }
+  },
+  {
+    "track": "emotions",
+    "day_no": 3,
+    "texts": {
+      "en": {
+        "title": "Stop checking their profile",
+        "lesson": "Every time you check old chats or photos, you reopen the wound. Give your eyes a break today.",
+        "bad_example": "Let me just see if they posted a new story.",
+        "better_example": "Checking will only hurt me. Let me put the phone down.",
+        "task": "Use the Urge timer for 10 minutes whenever you want to check their page."
+      },
+      "ml-Latn": {
+        "title": "Pazhaya chat-um profile-um nokkathirikku",
+        "lesson": "Pazhaya photos-um status-um nokkunna thorum vishamam koodum. Innu kannukalkku oru rest kodukku.",
+        "bad_example": "Avaru puthiya story itto ennu onnu nokkatte.",
+        "better_example": "Nokkiyal enikku thanne vishamam aakum. Phone thazhe vekkam.",
+        "task": "Nokkan thonnumbol 10 minute Urge timer use cheythu wait cheyyu."
+      },
+      "ml": {
+        "title": "പഴയ ചാറ്റുകളും പ്രൊഫൈലും നോക്കാതിരിക്കൂ",
+        "lesson": "പഴയ ഫോട്ടോകളും സ്റ്റാറ്റസും നോക്കുന്നതോറും മുറിവ് വീണ്ടും തുറക്കും. ഇന്ന് കണ്ണുകൾക്ക് ഒരു വിശ്രമം നൽകൂ.",
+        "bad_example": "അവർ പുതിയ സ്റ്റോറി ഇട്ടോ എന്ന് ഒന്ന് നോക്കട്ടെ.",
+        "better_example": "നോക്കിയാൽ എനിക്ക് തന്നെ സങ്കടം കൂടും. ഫോൺ മാറ്റിവെക്കാം.",
+        "task": "പ്രൊഫൈൽ നോക്കാൻ തോന്നുമ്പോഴെല്ലാം 10 മിനിറ്റ് ടൈമർ വെച്ച് കാത്തിരിക്കൂ."
+      }
+    }
+  },
+  {
+    "track": "emotions",
+    "day_no": 4,
+    "texts": {
+      "en": {
+        "title": "Talk to one person you trust",
+        "lesson": "You don't need them to solve your problem. Just hearing a friendly voice makes a heavy day lighter.",
+        "bad_example": "I shouldn't bother anyone with my problems.",
+        "better_example": "Hey, I'm having a rough day. Can we talk for 5 minutes?",
+        "task": "Call or text one friend or family member just to say hello today."
+      },
+      "ml-Latn": {
+        "title": "Viswasam ulla oralodu samsarikku",
+        "lesson": "Avaru prashnam solve cheyyanam ennilla. Snehathode onnu samsarichal thanne manassinu bharam kurayum.",
+        "bad_example": "Ente vishamam paranyu mattullavare shalyam cheyyanda.",
+        "better_example": "Hey, innu mood nallathalla. 5 minute samsarikkamo?",
+        "task": "Innu ninte oru friend-ino veettukarkko oru hello ayachu samsarikku."
+      },
+      "ml": {
+        "title": "വിശ്വാസമുള്ള ഒരാളോട് സംസാരിക്കൂ",
+        "lesson": "അവർ നിങ്ങളുടെ പ്രശ്നം പരിഹരിക്കണമെന്നില്ല. സ്നേഹമുള്ള ഒരാളുടെ ശബ്ദം കേൾക്കുമ്പോൾ തന്നെ ഭാരം കുറയും.",
+        "bad_example": "എന്റെ സങ്കടം പറഞ്ഞ് ആരെയും ശല്യപ്പെടുത്തേണ്ട.",
+        "better_example": "ഹേയ്, ഇന്ന് മനസ്സിന് ഒരു സുഖമില്ല. 5 മിനിറ്റ് സംസാരിക്കാമോ?",
+        "task": "ഇന്ന് വിശ്വാസമുള്ള ഒരു സുഹൃത്തിനോടോ വീട്ടുകാരോടോ അല്പനേരം സംസാരിക്കൂ."
+      }
+    }
+  },
+  {
+    "track": "emotions",
+    "day_no": 5,
+    "texts": {
+      "en": {
+        "title": "Be kind to yourself tonight",
+        "lesson": "Sadness takes energy from your body too. Eat something warm, drink water, and sleep on time.",
+        "bad_example": "I didn't do anything useful today. I'm terrible.",
+        "better_example": "Today was hard, and getting through it is enough.",
+        "task": "Do one small kind thing for your body tonight: water, food, or early sleep."
+      },
+      "ml-Latn": {
+        "title": "Innu rathri ninnodu thanne sneham kaanikku",
+        "lesson": "Vishamam shareerathinum ksheenam tharum. Nalla bhakshanam kazhichu, vellam kudichu, nerathe urangu.",
+        "bad_example": "Innu onnum cheythilla, njan verum useless aanu.",
+        "better_example": "Innu budhimuttulla divasam aayirunnu, njan ithuvare ethiyathu thanne valuthanu.",
+        "task": "Innu rathri shareerathinu vendi oru nalla karyam cheyyu: vellam, bhakshanam, allenkil nerathe urakkam."
+      },
+      "ml": {
+        "title": "ഇന്ന് രാത്രി നിങ്ങളോട് തന്നെ കരുണ കാണിക്കൂ",
+        "lesson": "സങ്കടം ശരീരത്തിനും ക്ഷീണം നൽകും. നല്ല ഭക്ഷണം കഴിച്ച്, വെള്ളം കുടിച്ച്, നേരത്തെ ഉറങ്ങൂ.",
+        "bad_example": "ഇന്ന് ഒരു കാര്യവും ചെയ്തില്ല, ഞാൻ ഒന്നിനും കൊള്ളില്ല.",
+        "better_example": "ഇന്ന് പ്രയാസമുള്ള ദിവസമായിരുന്നു, അത് കടന്നുപോയത് തന്നെ വലിയ കാര്യം.",
+        "task": "ഇന്ന് രാത്രി ശരീരത്തിനായി ഒരു ചെറിയ നല്ല കാര്യം ചെയ്യൂ: വെള്ളം, ഭക്ഷണം, അല്ലെങ്കിൽ നേരത്തെയുള്ള ഉറക്കം."
+      }
+    }
+  },
+  {
+    "track": "work",
+    "day_no": 1,
+    "texts": {
+      "en": {
+        "title": "Take criticism without defending",
+        "lesson": "When someone corrects our work, our reflex is to argue. Pause, listen, and thank them before answering.",
+        "bad_example": "That wasn't my fault! Nobody told me!",
+        "better_example": "Thanks for pointing that out. I'll think about it and fix it.",
+        "task": "If someone corrects you today, reply 'Thanks, I'll think about it' once."
+      },
+      "ml-Latn": {
+        "title": "Vimarshanam kettaal udane tharkkikkanda",
+        "lesson": "Work-il oru correction kittumbol nammal udane karanangal parayum. Aadyam kelkku, pinne reply cheyyu.",
+        "bad_example": "Athu ente thettu alla! Ennodu aarum paranjilla!",
+        "better_example": "Paranjathinu nanni. Njan ithu nokki sheriyaakkam.",
+        "task": "Innu aarenkilum oru correction paranjal, 'Thanks, njan nokkam' ennu reply cheyyu."
+      },
+      "ml": {
+        "title": "വിമർശനം കേട്ടാൽ ഉടനെ തർക്കിക്കേണ്ട",
+        "lesson": "ജോലിയിലോ പഠനത്തിലോ ആരെങ്കിലും തിരുത്തുമ്പോൾ നമ്മൾ ഉടനെ ന്യായീകരിക്കാൻ നോക്കും. ആദ്യം കേൾക്കൂ.",
+        "bad_example": "അത് എന്റെ തെറ്റല്ല! എന്നോട് ആരും പറഞ്ഞില്ല!",
+        "better_example": "ചൂണ്ടിക്കാണിച്ചതിന് നന്ദി. ഞാൻ ഇത് ശ്രദ്ധിച്ച് ശരിയാക്കാം.",
+        "task": "ഇന്ന് ആരെങ്കിലും ഒരു തിരുത്ത് പറഞ്ഞാൽ 'നന്ദി, ഞാൻ ശ്രദ്ധിക്കാം' എന്ന് ഒരിക്കൽ മറുപടി പറയൂ."
+      }
+    }
+  },
+  {
+    "track": "work",
+    "day_no": 2,
+    "texts": {
+      "en": {
+        "title": "Ask early when you are stuck",
+        "lesson": "Hiding a doubt for days makes the problem bigger. Asking early shows you care about doing it right.",
+        "bad_example": "Saying nothing for 3 days and missing the deadline.",
+        "better_example": "I'm stuck on step 2. Can you spare 5 minutes to guide me?",
+        "task": "Ask one clear question early today instead of guessing alone."
+      },
+      "ml-Latn": {
+        "title": "Stuck aayal nerathe chodikku",
+        "lesson": "Samshayam moodivechal prashnam valuthakum. Nerathe chodikkunnathu work nannakan sahayikkum.",
+        "bad_example": "3 divasam onnum parayathe irunnittu deadline thettikkuka.",
+        "better_example": "Ee step-il oru doubt und. 5 minute onnu paranyu tharamo?",
+        "task": "Innu ottakku vishamikkunnathinu pakaram oru doubt nerathe chodikku."
+      },
+      "ml": {
+        "title": "സംശയം വന്നാൽ നേരത്തെ ചോദിക്കൂ",
+        "lesson": "സംശയം മറച്ചുവെച്ചാൽ പ്രശ്നം വലുതാകും. നേരത്തെ ചോദിക്കുന്നത് ജോലി നന്നാക്കാൻ സഹായിക്കും.",
+        "bad_example": "മൂന്ന് ദിവസം ഒന്നും പറയാതിരുന്നിട്ട് അവസാനം സമയം തെറ്റിക്കുക.",
+        "better_example": "ഈ ഭാഗത്ത് എനിക്ക് ഒരു സംശയമുണ്ട്. 5 മിനിറ്റ് ഒന്ന് പറഞ്ഞു തരാമോ?",
+        "task": "ഇന്ന് ഒറ്റയ്ക്ക് വിഷമിക്കുന്നതിനു പകരം ഒരു സംശയം നേരത്തെ ചോദിക്കൂ."
+      }
+    }
+  },
+  {
+    "track": "work",
+    "day_no": 3,
+    "texts": {
+      "en": {
+        "title": "Admit a work mistake early",
+        "lesson": "Everyone makes mistakes at work. Telling your team early with a fix builds trust.",
+        "bad_example": "Blaming the computer or hiding the error.",
+        "better_example": "I made a mistake in the report. Here is how I am fixing it.",
+        "task": "If you slip up on something small today, own it quickly and offer a fix."
+      },
+      "ml-Latn": {
+        "title": "Thettu pattiyal nerathe sammathikku",
+        "lesson": "Ellavarkkum joli-yil thettu pattum. Athu marachu vekkunnathinu pakaram nerathe paranyu solve cheyyunnathanu nallathu.",
+        "bad_example": "System problem aayirunnu ennu paranju ozhivakunnathu.",
+        "better_example": "Report-il enikku oru thettu patti. Njan athu ippol sheriyaakkam.",
+        "task": "Innu enthenkilum cheriya thettu pattiyal udane sammathichu athu sheriyaakkan nokku."
+      },
+      "ml": {
+        "title": "തെറ്റ് പറ്റിയാൽ നേരത്തെ സമ്മതിക്കൂ",
+        "lesson": "എല്ലാവർക്കും ജോലിയിൽ തെറ്റ് പറ്റും. അത് മറച്ചുവെക്കുന്നതിനേക്കാൾ നേരത്തെ പറഞ്ഞ് ശരിയാക്കുന്നതാണ് വിശ്വാസം കൂട്ടുന്നത്.",
+        "bad_example": "കമ്പ്യൂട്ടറിന്റെ കുഴപ്പമാണെന്ന് പറഞ്ഞ് ഒഴിയുന്നത്.",
+        "better_example": "റിപ്പോർട്ടിൽ എനിക്ക് ഒരു തെറ്റ് പറ്റി. ഞാൻ അത് ഇപ്പോൾ തന്നെ ശരിയാക്കാം.",
+        "task": "ഇന്ന് ചെറിയൊരു തെറ്റ് പറ്റിയാൽ മറച്ചുവെക്കാതെ ഉടനെ സമ്മതിച്ച് ശരിയാക്കൂ."
+      }
+    }
+  },
+  {
+    "track": "work",
+    "day_no": 4,
+    "texts": {
+      "en": {
+        "title": "Say 'I need time to check'",
+        "lesson": "You don't have to answer every question on the spot. Giving a wrong rush answer causes trouble later.",
+        "bad_example": "Yes yes, I'll finish everything by tonight! (when you can't)",
+        "better_example": "Let me check my tasks and get back to you in an hour.",
+        "task": "Before promising a deadline today, pause and say 'Let me check first'."
+      },
+      "ml-Latn": {
+        "title": "'Onnu nokkittu parayam' ennu parayu",
+        "lesson": "Ella chodyathinum udane utharam parayanam ennilla. Thidukkam katti vaaku koduthal pinne budhimuttum.",
+        "bad_example": "Athu innu rathri thanne theerkam! (cheyyan pattathappol)",
+        "better_example": "Njan ente work onnu nokkittu oru manikkoorinu ullil parayam.",
+        "task": "Innu aarkkenkilum samayam vaaku kodukkunnathinu munpu 'Onnu nokkittu parayam' ennu parayu."
+      },
+      "ml": {
+        "title": "'ഒന്ന് നോക്കിയിട്ട് പറയാം' എന്ന് പറയൂ",
+        "lesson": "എല്ലാ ചോദ്യത്തിനും ഉടനെ ഉത്തരം പറയണമെന്നില്ല. തിടുക്കപ്പെട്ട് വാക്ക് കൊടുത്താൽ പിന്നീട് ബുദ്ധിമുട്ടാകും.",
+        "bad_example": "അത് ഇന്ന് രാത്രി തന്നെ തീർക്കാം! (ചെയ്യാൻ പറ്റാത്തപ്പോൾ)",
+        "better_example": "ഞാൻ എന്റെ ജോലികൾ ഒന്ന് നോക്കിയിട്ട് ഒരു മണിക്കൂറിനുള്ളിൽ പറയാം.",
+        "task": "ഇന്ന് ആർക്കെങ്കിലും സമയം വാക്ക് കൊടുക്കുന്നതിനു മുമ്പ് 'ഒന്ന് നോക്കിയിട്ട് പറയാം' എന്ന് പറയൂ."
+      }
+    }
+  },
+  {
+    "track": "work",
+    "day_no": 5,
+    "texts": {
+      "en": {
+        "title": "Leave work stress outside the door",
+        "lesson": "Your family or friends are not the ones who stressed you at work. Take 5 quiet minutes before talking to them.",
+        "bad_example": "Shouting at home because your boss scolded you.",
+        "better_example": "Work was hard today. Give me 10 minutes to fresh up.",
+        "task": "Take 5 deep breaths when you finish work or study before talking to family."
+      },
+      "ml-Latn": {
+        "title": "Work tension veettil kondupokanda",
+        "lesson": "Office-ile deshyam veettil ullavarodu theerkkaruthu. Samsarikkunnathinu munpu 5 minute shanthamayi irikku.",
+        "bad_example": "Boss vazhakku paranjathinu veettukarodu choodavuka.",
+        "better_example": "Innu joli bharam kooduthal aayirunnu. 10 minute kazhinju samsarikkam.",
+        "task": "Joli allenkil padanam kazhinju 5 deep breath eduthittേ veettil ullavarodu samsarikku."
+      },
+      "ml": {
+        "title": "ജോലിയിലെ ടെൻഷൻ വീട്ടിലേക്ക് കൊണ്ടുപോകേണ്ട",
+        "lesson": "ഓഫീസിലെ ദേഷ്യം വീട്ടിലുള്ളവരോട് തീർക്കരുത്. സംസാരിക്കുന്നതിനു മുമ്പ് 5 മിനിറ്റ് ശാന്തമായി ഇരിക്കൂ.",
+        "bad_example": "ബോസ് വഴക്ക് പറഞ്ഞതിന് വീട്ടുകാരോട് ചൂടാവുന്നത്.",
+        "better_example": "ഇന്ന് ജോലിഭാരം കൂടുതലായിരുന്നു. 10 മിനിറ്റ് കഴിഞ്ഞ് സംസാരിക്കാം.",
+        "task": "ജോലിയോ പഠനമോ കഴിഞ്ഞ് 5 ദീർഘശ്വാസം എടുത്തതിനു ശേഷം മാത്രം വീട്ടുകാരോട് സംസാരിക്കൂ."
+      }
+    }
+  },
+  {
+    "track": "relationships",
+    "day_no": 1,
+    "texts": {
+      "en": {
+        "title": "Apologise without excuses",
+        "lesson": "Adding 'but you also...' ruins a real sorry. Keep your apology clean and honest.",
+        "bad_example": "I'm sorry, but you started it first.",
+        "better_example": "I'm sorry I spoke harshly. That wasn't fair to you.",
+        "task": "Say a clean 'sorry' once today with no 'but', if you owe one."
+      },
+      "ml-Latn": {
+        "title": "'Pakshe' illathe sorry parayu",
+        "lesson": "Sorry parayumbol 'pakshe neeyum...' ennu kooticherkkal. Clean aayi sorry paranjal mathi.",
+        "bad_example": "Sorry, pakshe neeyanu aadyam thudangiyathu.",
+        "better_example": "Njan deshyathil samsarichathinu sorry. Athu sheriyayilla.",
+        "task": "Innu oru 'pakshe' koodathe clean aayi oru sorry parayu."
+      },
+      "ml": {
+        "title": "'പക്ഷേ' ഇല്ലാതെ ക്ഷമ ചോദിക്കൂ",
+        "lesson": "ക്ഷമ ചോദിക്കുമ്പോൾ 'പക്ഷേ നീയും...' എന്ന് കൂട്ടിച്ചേർക്കരുത്. ഒഴികഴിവില്ലാതെ തുറന്നു പറയൂ.",
+        "bad_example": "ക്ഷമിക്കണം, പക്ഷേ നീയാണ് ആദ്യം തുടങ്ങിയത്.",
+        "better_example": "ഞാൻ ദേഷ്യത്തിൽ സംസാരിച്ചതിന് ക്ഷമിക്കണം. അത് ശരിയായില്ല.",
+        "task": "ഇന്ന് ആരുടെയെങ്കിലും അടുത്ത് ക്ഷമ ചോദിക്കാനുണ്ടെങ്കിൽ 'പക്ഷേ' ഇല്ലാതെ പറയൂ."
+      }
+    }
+  },
+  {
+    "track": "relationships",
+    "day_no": 2,
+    "texts": {
+      "en": {
+        "title": "Listen without fixing right away",
+        "lesson": "Sometimes your friend or partner just wants to share, not hear ten solutions. Ask: 'Do you want advice or just a listener?'",
+        "bad_example": "Why didn't you just do what I told you?",
+        "better_example": "That sounds tough. Do you want ideas, or just want me to listen?",
+        "task": "When someone vents to you today, ask if they want advice or just an ear."
+      },
+      "ml-Latn": {
+        "title": "Udane upadesham kodukkathe kelkku",
+        "lesson": "Chila samayathu avarkku vendathu upadesham alla, kelkkan oral mathram aanu. Chodichu nokku.",
+        "bad_example": "Njan paranjapole cheythal pore?",
+        "better_example": "Athu kelkkumbo vishamam und. Njan kettal mathiyo atho idea parayano?",
+        "task": "Innu aarenkilum vishamam paranjal, upadesham veno atho kettal mathiyo ennu chodikku."
+      },
+      "ml": {
+        "title": "ഉടനെ ഉപദേശം നൽകാതെ കേൾക്കൂ",
+        "lesson": "ചിലപ്പോൾ മറ്റൊരാൾക്ക് വേണ്ടത് ഉപദേശമല്ല, അവരെ കേൾക്കാൻ ഒരാൾ മാത്രമാണ്. ചോദിച്ചു നോക്കൂ.",
+        "bad_example": "ഞാൻ പറഞ്ഞതുപോലെ ചെയ്താൽ പോരായിരുന്നോ?",
+        "better_example": "അത് കേൾക്കുമ്പോൾ വിഷമമുണ്ട്. ഞാൻ കേട്ടാൽ മതിയോ അതോ വഴി പറഞ്ഞു തരണോ?",
+        "task": "ഇന്ന് ആരെങ്കിലും വിഷമം പങ്കുവെച്ചാൽ ഉപദേശം വേണോ അതോ കേട്ടാൽ മതിയോ എന്ന് ചോദിക്കൂ."
+      }
+    }
+  },
+  {
+    "track": "relationships",
+    "day_no": 3,
+    "texts": {
+      "en": {
+        "title": "Respect 'no' the first time",
+        "lesson": "Pushing someone after they said no breaks trust. Accepting a 'no' calmly shows real respect.",
+        "bad_example": "Come on, just this once, don't be boring!",
+        "better_example": "Okay, no problem at all. Maybe another time.",
+        "task": "If someone says no to you today, smile and accept it the first time."
+      },
+      "ml-Latn": {
+        "title": "Aadyam parayunna 'no' bahumanikku",
+        "lesson": "Oral pattilla ennu paranjal veendum nirbandhikkaruthu. Aadyam thanne sammathikkunnathanu bahumanam.",
+        "bad_example": "Ayye, ithu oru thavana koodi vaa, bore aakalle!",
+        "better_example": "Ok, kuzhappamilla. Namukku pinne nokkam.",
+        "task": "Innu aarenkilum ninakku 'no' paranjal aadyam thanne shanthamayi sammathikku."
+      },
+      "ml": {
+        "title": "ആദ്യം പറയുന്ന 'പറ്റില്ല' എന്നതിനെ ബഹുമാനിക്കൂ",
+        "lesson": "ഒരാൾ പറ്റില്ല എന്ന് പറഞ്ഞാൽ വീണ്ടും നിർബന്ധിക്കരുത്. അത് ആദ്യം തന്നെ അംഗീകരിക്കുന്നത് വിശ്വാസം കൂട്ടും.",
+        "bad_example": "അയ്യേ, ഇതൊരു തവണ കൂടി വാ, മടി കാണിക്കാതെ!",
+        "better_example": "ശരി, കുഴപ്പമില്ല. നമുക്ക് മറ്റൊരിക്കൽ ആകാം.",
+        "task": "ഇന്ന് ആരെങ്കിലും 'പറ്റില്ല' എന്ന് പറഞ്ഞാൽ ആദ്യം തന്നെ പുഞ്ചിരിയോടെ അംഗീകരിക്കൂ."
+      }
+    }
+  },
+  {
+    "track": "relationships",
+    "day_no": 4,
+    "texts": {
+      "en": {
+        "title": "Stick to one problem at a time",
+        "lesson": "Bringing up five old mistakes during one small talk turns it into a war. Talk only about today.",
+        "bad_example": "You did this today, and last month, and on my birthday too!",
+        "better_example": "Let's focus on today's issue first.",
+        "task": "In any disagreement today, don't bring up anything from the past."
+      },
+      "ml-Latn": {
+        "title": "Pazhaya karyangal edukkathe oru prashnam samsarikku",
+        "lesson": "Oru cheriya vazhakkil pazhaya anju karyangal koodi eduthal onnum theerilla. Innathe karyam mathram parayu.",
+        "bad_example": "Innum ingane, kazhinja masavum ingane, birthday-kkum ingane!",
+        "better_example": "Namukku innathe karyam mathram aadyam samsarikkam.",
+        "task": "Innu enthenkilum abhipraya vyathyasam undayal pazhaya karyangal onnum edukkathirikku."
+      },
+      "ml": {
+        "title": "പഴയ കാര്യങ്ങൾ എടുക്കാതെ ഇന്നത്തെ കാര്യം മാത്രം സംസാരിക്കൂ",
+        "lesson": "ഒരു ചെറിയ തർക്കത്തിൽ പഴയ കാര്യങ്ങൾ കൂടി വലിച്ചിട്ടാൽ ഒന്നും തീരില്ല. ഇന്നത്തെ കാര്യം മാത്രം സംസാരിക്കൂ.",
+        "bad_example": "ഇന്നും ഇങ്ങനെ, കഴിഞ്ഞ മാസവും ഇങ്ങനെ, എന്റെ പിറന്നാളിനും ഇങ്ങനെ!",
+        "better_example": "നമുക്ക് ഇന്നത്തെ കാര്യം മാത്രം ആദ്യം സംസാരിക്കാം.",
+        "task": "ഇന്ന് എന്തെങ്കിലും അഭിപ്രായ വ്യത്യാസം ഉണ്ടായാൽ പഴയ കാര്യങ്ങൾ ഒന്നും എടുത്തിടാതിരിക്കൂ."
+      }
+    }
+  },
+  {
+    "track": "relationships",
+    "day_no": 5,
+    "texts": {
+      "en": {
+        "title": "Notice one good thing today",
+        "lesson": "We easily notice what people do wrong, and forget to mention what they do right.",
+        "bad_example": "Only texting someone when you need a favour or want to complain.",
+        "better_example": "Hey, thanks for helping me yesterday. It really helped.",
+        "task": "Send one short thank-you or kind note to someone today."
+      },
+      "ml-Latn": {
+        "title": "Innu oru nalla karyam parayu",
+        "lesson": "Mattullavarude thettukal nammal vegam kaanum, pakshe nalla karyangal parayan marakkum.",
+        "bad_example": "Aavashyam ullappol allenkil parathi parayan mathram message ayakkunnathu.",
+        "better_example": "Innale sahayichathinu valare nanni. Athu valiya upakaram aayi.",
+        "task": "Innu aarkkenkilum oru cheriya 'thanks' allenkil nalla vaaku ayakku."
+      },
+      "ml": {
+        "title": "ഇന്ന് ഒരാളുടെ നല്ലൊരു കാര്യം എടുത്തു പറയൂ",
+        "lesson": "മറ്റുള്ളവരുടെ തെറ്റുകൾ നമ്മൾ വേഗം കാണും, പക്ഷേ നല്ല കാര്യങ്ങൾ അഭിനന്ദിക്കാൻ മറക്കും.",
+        "bad_example": "ആവശ്യമുള്ളപ്പോൾ അല്ലെങ്കിൽ പരാതി പറയാൻ മാത്രം മെസ്സേജ് അയക്കുന്നത്.",
+        "better_example": "ഇന്നലെ സഹായിച്ചതിന് വലിയ നന്ദി. അത് ഒരുപാട് ഉപകാരമായി.",
+        "task": "ഇന്ന് ഒരാൾക്ക് ഒരു ചെറിയ നന്ദിയോ നല്ല വാക്കോ അയക്കൂ."
+      }
+    }
+  },
+  {
+    "track": "actions",
+    "day_no": 1,
+    "texts": {
+      "en": {
+        "title": "Think about tomorrow morning",
+        "lesson": "An impulse feels urgent right now. Ask yourself: 'How will I feel about this tomorrow morning?'",
+        "bad_example": "I don't care what happens later, I'll do it now!",
+        "better_example": "Will I be glad I did this tomorrow morning?",
+        "task": "Before one big choice today, pause and picture tomorrow morning."
+      },
+      "ml-Latn": {
+        "title": "Naale ravile engane thonnum ennu chinthikku",
+        "lesson": "Thidukkathil oru karyam cheyyan thonnumbol, 'Naale ravile enikku ithine patti enthu thonnum?' ennu chodikku.",
+        "bad_example": "Pinne enthu vannalum kuzhappamilla, njan ippol cheyyum!",
+        "better_example": "Naale ravile ithu orthu enikku santhosham thonnumo?",
+        "task": "Innu oru theerumanam edukkunnathinu munpu naale ravile oru nimisham chinthikku."
+      },
+      "ml": {
+        "title": "നാളെ രാവിലെ എന്ത് തോന്നും എന്ന് ചിന്തിക്കൂ",
+        "lesson": "തിടുക്കത്തിൽ ഒരു കാര്യം ചെയ്യാൻ തോന്നുമ്പോൾ, 'നാളെ രാവിലെ എനിക്ക് ഇതിനെക്കുറിച്ച് എന്ത് തോന്നും?' എന്ന് ചോദിക്കൂ.",
+        "bad_example": "പിന്നെ എന്ത് വന്നാലും കുഴപ്പമില്ല, ഞാൻ ഇപ്പോൾ ചെയ്യും!",
+        "better_example": "നാളെ രാവിലെ ഇത് ഓർത്ത് എനിക്ക് സന്തോഷം തോന്നുമോ?",
+        "task": "ഇന്ന് ഒരു തീരുമാനം എടുക്കുന്നതിനു മുമ്പ് നാളെ രാവിലത്തെ കാര്യം ഒരു നിമിഷം ഓർക്കൂ."
+      }
+    }
+  },
+  {
+    "track": "actions",
+    "day_no": 2,
+    "texts": {
+      "en": {
+        "title": "Check who else gets affected",
+        "lesson": "Many choices look personal, but they affect family, friends, or teammates too.",
+        "bad_example": "It's my life, nobody else matters.",
+        "better_example": "Who else will be affected if I do this?",
+        "task": "Before acting on a strong urge today, name one other person it affects."
+      },
+      "ml-Latn": {
+        "title": "Ithu aare okke badhikkum ennu nokku",
+        "lesson": "Chila karyangal nammude mathram aanennu thonnum, pakshe veettukareyum friends-ineyum badhikkam.",
+        "bad_example": "Ithu ente jeevitham aanu, aarem nokkanda.",
+        "better_example": "Njan ithu cheythal vere aarkkenkilum vishamam undakumo?",
+        "task": "Innu oru theerumanam edukkunnathinu munpu ithu vere aare badhikkum ennu chinthikku."
+      },
+      "ml": {
+        "title": "ഇത് മറ്റാരെ ബാധിക്കുമെന്ന് നോക്കൂ",
+        "lesson": "ചില തീരുമാനങ്ങൾ നമ്മളെ മാത്രമേ ബാധിക്കൂ എന്ന് തോന്നും, പക്ഷേ വീട്ടുകാരെയും സുഹൃത്തുക്കളെയും അത് ബാധിച്ചേക്കാം.",
+        "bad_example": "ഇത് എന്റെ ജീവിതമാണ്, വേറെ ആരെയും നോക്കേണ്ട.",
+        "better_example": "ഞാൻ ഇത് ചെയ്താൽ മറ്റാർക്കെങ്കിലും വിഷമമോ ബുദ്ധിമുട്ടോ ഉണ്ടാകുമോ?",
+        "task": "ഇന്ന് ഒരു കാര്യം ചെയ്യുന്നതിനു മുമ്പ് ഇത് മറ്റാരെ ബാധിക്കുമെന്ന് ഒന്ന് ചിന്തിക്കൂ."
+      }
+    }
+  },
+  {
+    "track": "actions",
+    "day_no": 3,
+    "texts": {
+      "en": {
+        "title": "Pause before promising or buying",
+        "lesson": "Excited promises and late-night shopping often bring regret. Sleep one night before deciding.",
+        "bad_example": "Sure, I'll pay for everyone right now!",
+        "better_example": "Let me think tonight and confirm tomorrow.",
+        "task": "Wait 24 hours before one non-urgent buy or big promise today."
+      },
+      "ml-Latn": {
+        "title": "Vaaku kodukkunnathinu munpu oru divasam wait cheyyu",
+        "lesson": "Aaveshathil kodukkunna vaakkukalum rathri vaangunna saadhanangalum pinne khedam tharum.",
+        "bad_example": "Athu njan ippol thanne edukkamm!",
+        "better_example": "Njan innu onnu alochichittu naale urappu parayam.",
+        "task": "Innu athyavashyam illatha oru buying allenkil valiya vaaku 24 manikkoor maatti vekku."
+      },
+      "ml": {
+        "title": "വാക്ക് കൊടുക്കുന്നതിനും വാങ്ങുന്നതിനും മുമ്പ് കാത്തിരിക്കൂ",
+        "lesson": "ആവേശത്തിൽ കൊടുക്കുന്ന വാക്കുകളും രാത്രി വാങ്ങുന്ന സാധനങ്ങളും പിന്നീട് സങ്കടമുണ്ടാക്കാം. ഒരു രാത്രി ആലോചിക്കൂ.",
+        "bad_example": "അത് ഞാൻ ഇപ്പോൾ തന്നെ എടുക്കാം!",
+        "better_example": "ഞാൻ ഇന്ന് ഒന്ന് ആലോചിച്ചിട്ട് നാളെ ഉറപ്പ് പറയാം.",
+        "task": "ഇന്ന് അത്യാവശ്യമില്ലാത്ത ഒരു വാങ്ങലോ വലിയ വാക്കോ 24 മണിക്കൂർ മാറ്റിവെക്കൂ."
+      }
+    }
+  },
+  {
+    "track": "actions",
+    "day_no": 4,
+    "texts": {
+      "en": {
+        "title": "Say no to peer pressure",
+        "lesson": "Doing something just to look cool or fit in feels good for 5 minutes and bad for days.",
+        "bad_example": "Everyone is doing it, so I have to.",
+        "better_example": "You guys go ahead, I'll pass on this one.",
+        "task": "Ask yourself today: 'Do I really want this, or am I trying to impress?'"
+      },
+      "ml-Latn": {
+        "title": "Mattullavare kaanikkan onnum cheyyanda",
+        "lesson": "Friends nirbandhikkunnathu kondu mathram oru karyam cheythal pinne vishamam aakum.",
+        "bad_example": "Ellarum cheyyunnundu, appol njanum cheyyanam.",
+        "better_example": "Ningal cheytho, enikku ithu venda.",
+        "task": "Innu oru karyam cheyyumbol chodikku: 'Ithu enikku ishtam ullathu kondano atho kaanikkan vendiyano?'"
+      },
+      "ml": {
+        "title": "മറ്റുള്ളവരെ കാണിക്കാൻ വേണ്ടി ഒന്നും ചെയ്യേണ്ട",
+        "lesson": "കൂട്ടുകാർ നിർബന്ധിക്കുന്നത് കൊണ്ട് മാത്രം ഒരു കാര്യം ചെയ്താൽ കുറച്ചു കഴിഞ്ഞാൽ വിഷമം തോന്നും.",
+        "bad_example": "എല്ലാവരും ചെയ്യുന്നുണ്ട്, അപ്പോൾ ഞാനും ചെയ്യണം.",
+        "better_example": "നിങ്ങൾ ചെയ്തോളൂ, എനിക്ക് ഇത് വേണ്ട.",
+        "task": "ഇന്ന് ഒരു കാര്യം ചെയ്യുമ്പോൾ ചോദിക്കൂ: 'ഇത് എനിക്ക് വേണ്ടതാണോ അതോ കാണിക്കാൻ വേണ്ടിയാണോ?'"
+      }
+    }
+  },
+  {
+    "track": "actions",
+    "day_no": 5,
+    "texts": {
+      "en": {
+        "title": "Review your week and pick one habit",
+        "lesson": "Real change comes from one small habit you repeat, not ten big promises you forget.",
+        "bad_example": "From tomorrow I will change my whole life!",
+        "better_example": "Waiting 10 minutes before replying helped me most this week.",
+        "task": "Write down the one small habit that helped you most this week."
+      },
+      "ml-Latn": {
+        "title": "Ee aazhcha nokki oru nalla sheelam thiranjedukku",
+        "lesson": "10 valiya theerumanangal edukkunnaekkalum nallathu oru cheriya nalla sheelam thudarunnathanu.",
+        "bad_example": "Naale muthal njan muzhuvan maari pokum!",
+        "better_example": "Reply cheyyunnathinu munpu wait cheyyunnathu ee aazhcha enikku valare sahayam aayi.",
+        "task": "Ee aazhcha ninne ettavum sahayicha oru cheriya sheelam note-il ezhuthu."
+      },
+      "ml": {
+        "title": "ഈ ആഴ്ച നോക്കി ഒരു നല്ല ശീലം തിരഞ്ഞെടുക്കൂ",
+        "lesson": "പത്തു വലിയ തീരുമാനങ്ങൾ എടുക്കുന്നതിനേക്കാൾ നല്ലത് ഒരു ചെറിയ നല്ല ശീലം തുടരുന്നതാണ്.",
+        "bad_example": "നാളെ മുതൽ ഞാൻ മുഴുവനായി മാറും!",
+        "better_example": "മറുപടിക്ക് മുമ്പ് കാത്തിരിക്കുന്നത് ഈ ആഴ്ച എന്നെ ഒരുപാട് സഹായിച്ചു.",
+        "task": "ഈ ആഴ്ച നിങ്ങളെ ഏറ്റവും സഹായിച്ച ഒരു ചെറിയ ശീലം നോട്ടിൽ എഴുതൂ."
+      }
+    }
+  }
+]

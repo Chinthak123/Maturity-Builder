@@ -1,0 +1,321 @@
+{
+  "app": {
+    "name": "Maturity Builder",
+    "tagline": "Nannayi parayam. Nannayi chinthikkam. Nannayi cheyyam.",
+    "notTherapistTitle": "Thudangunnathinu munpu oru cheriya karyam",
+    "notTherapist": "Ee app daily communication-num manassine support cheyyunna tips tharunnu. Ithu doctor-o therapist-o alla.",
+    "aiPrivacy": "AI tools-il ningal type cheyyunnathu reply kittan AI service-ilekku ayakkum. Nammal athu save cheyyilla.",
+    "gotIt": "Shari, manasilayi",
+    "back": "Thirichu pokam",
+    "loading": "Chinthikkunnu...",
+    "copied": "Copy aayi"
+  },
+  "nav": {
+    "home": "Home",
+    "today": "Innu",
+    "journal": "Journal",
+    "help": "Sahayam"
+  },
+  "home": {
+    "title": "Ippol enthu thonnunnu?",
+    "message": "Oru message ayakkanam",
+    "messageSub": "Message shanthavum vyakthavum aakkam",
+    "angry": "Enikku deshyam varunnu",
+    "angrySub": "Send cheyyunnathinu munpu onnu thanuppikkam",
+    "sad": "Enikku sankadam aanu",
+    "sadSub": "Manassu thurannu parayam, time edukkam",
+    "about": "Njan oru karyam cheyyan pokunnu",
+    "aboutSub": "4 chodyangal aadyam nokkam",
+    "mistake": "Enikku oru thettu patti",
+    "mistakeSub": "Ini enthu sheriyaakkan pattum ennu nokkam",
+    "todayRow": "Innathe paadam",
+    "day": "Day {{num}}"
+  },
+  "rewrite": {
+    "title": "Nannayi parayam",
+    "who": "Aarkku vendiyanu?",
+    "boss": "Boss",
+    "parent": "Achan, Amma",
+    "friend": "Friend",
+    "partner": "Partner",
+    "other": "Mattoral",
+    "placeholder": "Parayanam ennu ullathu ivide ezhuthu",
+    "button": "Better aakkam",
+    "result": "Better version",
+    "why": "Enthaanu maattiyathu",
+    "phraseBankTitle": "Quick phrase bank",
+    "phraseBankHint": "Oru card thottu copy cheyyu allenkil edit cheyyan box-il idu.",
+    "edit": "Edit",
+    "phrases": [
+      {
+        "id": "say-no",
+        "title": "Polite aayi 'no'",
+        "value": "Enikku innu ithu cheyyan pattilla, sorry."
+      },
+      {
+        "id": "need-time",
+        "title": "Samayam chodikkam",
+        "value": "Njan onnu nokkittu oru manikkoorinu ullil parayam."
+      },
+      {
+        "id": "pause-fight",
+        "title": "Vazhakku nirtham",
+        "value": "Enikku ippol nalla deshyam und. 20 minute kazhinju samsarikkam."
+      },
+      {
+        "id": "clean-sorry",
+        "title": "Clean sorry",
+        "value": "Njan nerathe deshyathil samsarichathinu sorry. Athu sheriyayilla."
+      }
+    ]
+  },
+  "cool": {
+    "title": "Deshya message thanuppikkam",
+    "subtitle": "Aadyam wait cheyyu, allenkil ithu engane kelkkum ennu nokku.",
+    "placeholder": "Deshyathode ezhuthiya message ivide idu",
+    "button": "Thanuppikkam",
+    "pauseTitle": "Aadyam 10 minute wait cheyyu",
+    "pauseHint": "Pathukke shwasam edukkuka... viduka.",
+    "stillAngry": "Enikku ithu check cheyyanam",
+    "doneWaiting": "Ippol manassu shanthamayi",
+    "howItSounds": "Mattoralikku ithu engane thonnum",
+    "tip": "Oru cheriya tip"
+  },
+  "support": {
+    "title": "Manassinu aashwasam",
+    "moodPrompt": "Ippol manassil enthanu kooduthal?",
+    "moods": {
+      "sad": "Sankadam",
+      "empty": "Shunyam",
+      "angry": "Deshyam",
+      "missing_them": "Miss cheyyunnu",
+      "embarrassed": "Naanakkedu"
+    },
+    "tabs": {
+      "chat": "Samsarikkam",
+      "unsent": "Ayakkanda",
+      "urge": "Urge timer",
+      "guide": "30-min guide",
+      "path": "7-day vazhi"
+    },
+    "chatPlaceholder": "Enthu patti ennu parayu...",
+    "chatSend": "Ayakku",
+    "chatEmpty": "Malayalam, Manglish, English ethil venamenkilum ezhutham. Server-il onnum save aakilla.",
+    "unsentHint": "Ee browser-il mathram irikkum. 'Better aakkam' thottal mathrame server-il poku.",
+    "unsentPlaceholder": "Ayakkan thonniyathu ellam ivide ezhuthu...",
+    "makeCalmer": "Better aakkam",
+    "savePrivate": "Journal-il save cheyyu",
+    "savedNote": "Ninte Journal-il private aayi save cheythu.",
+    "urgeTitle": "Thonnal marunnathu vare wait cheyyu",
+    "urgeSubtitle": "Message ayakkano profile nokkano ulla thonnal 10 minute kazhinjal kurayum.",
+    "urgeStart": "10-minute timer thudangu",
+    "guideTitle": "Aadyathe 30 minute",
+    "guideSteps": [
+      "Oru glass vellam pathukke kudikku.",
+      "Phone 10 minute matti vekku.",
+      "5 pravashyam pathukke shwasam edukku.",
+      "Innu rathri valiya message onnum ayakkanda.",
+      "Thanuppa vellathil mukham kazhuku, enthenkilum kazhikku."
+    ],
+    "pathTitle": "7-day healing vazhi",
+    "pathSwipeHint": "7 divasathe card-ukal swipe cheyyu allenkil arrow-il thodu.",
+    "pathPrev": "Mumbathe divasam",
+    "pathNext": "Adutha divasam",
+    "pathActions": [
+      "30-min guide thurakku",
+      "Urge timer thudangu",
+      "Ayakkanda box thurakku",
+      "Samsarikkam",
+      "10-min timer thudangu",
+      "Journal thurakku",
+      "Innathe paadam kaanu"
+    ],
+    "pathDays": [
+      {
+        "day": 1,
+        "title": "Innu kadannu poku",
+        "detail": "Bhakshanam kazhikku, vellam kudikku, rest edukku."
+      },
+      {
+        "day": 2,
+        "title": "Nokkaruthu",
+        "detail": "Avarude status-um pazhaya chat-um nokkathirikku."
+      },
+      {
+        "day": 3,
+        "title": "Ezhuthi vekku",
+        "detail": "Ayakkunnathinu pakaram 'Ayakkanda' box-il ezhuthu."
+      },
+      {
+        "day": 4,
+        "title": "Viswasam ulla oralodu parayu",
+        "detail": "Oru friend-ino veettukarkko 5 minute vilikku."
+      },
+      {
+        "day": 5,
+        "title": "Onnu nadakkan irangu",
+        "detail": "Purathu 15 minute nadannu vaa."
+      },
+      {
+        "day": 6,
+        "title": "Oru nalla karyam kaanu",
+        "detail": "Innu santhosham thanna oru cheriya karyam ezhuthu."
+      },
+      {
+        "day": 7,
+        "title": "Pathukke munnottu nokku",
+        "detail": "Adutha aazhcha cheyyan ishtamulla oru cheriya sheelam edukku."
+      }
+    ]
+  },
+  "decide": {
+    "title": "Cheyyunnathinu munpu chinthikku",
+    "planLabel": "Enthanu cheyyan pokunnathu?",
+    "planPlaceholder": "Udaaharanam: Innu rathri job resign cheyyan pokunnu...",
+    "q1": "1. Naale ithu orthu kuzhappamillathe irikkan pattumo? Oru aazhcha kazhinjo?",
+    "q2": "2. Ithukondu aarkkenkilum vishamamo budhimutto undakumo?",
+    "q3": "3. Ithu enikku thanne venamennano, atho aarenkilum nirbandhichathu kondano?",
+    "q4": "4. Ettavum mosham aayi enthu sambhavikkam? Athu sahikkan pattumo?",
+    "answerPlaceholder": "Cheruthayi utharam...",
+    "button": "Plan check cheyyam",
+    "risk": {
+      "low": "Valiya risk illa",
+      "medium": "Onnu koodi chinthikkunnathu nallathu",
+      "high": "Valiya risk — ippol nirthi oralodu samsarikku"
+    },
+    "wrongTitle": "Enthu thettan sadhyatha undu",
+    "saferTitle": "Surakshithamaya vazhi",
+    "rememberTitle": "Ithu manassil vekku"
+  },
+  "recover": {
+    "title": "Enikku oru thettu patti",
+    "subtitle": "Oru thettu cheythu ennu vechu nee mosham aalalla.",
+    "pausePrompt": "Ezhuthunnathinu munpu 1 minute shanthamayi irikkamo?",
+    "startPause": "1 minute wait cheyyu",
+    "skipPause": "Ippol thanne ezhutham",
+    "placeholder": "Enthu patti ennu parayu...",
+    "button": "Sheriyaakkan sahayikku",
+    "canFix": "Ini sheriyaakkan pattunna karyangal",
+    "cannotFix": "Ini sammathikkenda karyangal",
+    "nextTime": "Adutha thavana cheyyenda cheriya sheelangal",
+    "apology": "Clean apology message"
+  },
+  "lesson": {
+    "today": "Innathe paadam",
+    "streak": "{{count}} divasam thudarchayayi",
+    "trackLabel": "Vishayam",
+    "tracks": {
+      "communication": "Nannayi samsarikkan",
+      "anger": "Deshyam niyanthrikkan",
+      "emotions": "Manassinte bharam",
+      "work": "Joliyum padanavum",
+      "relationships": "Bandhangal",
+      "actions": "Nalla theerumanam"
+    },
+    "avoid": "Ithu ozhivakkam",
+    "tryThis": "Ithu try cheyyam",
+    "todayTask": "Innathe cheriya task",
+    "reflectionPlaceholder": "Venamenkil oru cheriya note ezhuthu",
+    "finishedTitle": "Ee topic muzhuvan kazhinju!",
+    "finishedBody": "Mukalil ninnu vere topic thiranjedukku.",
+    "savedFeedback": "Save cheythu. Naale kaanam!"
+  },
+  "journal": {
+    "title": "Private journal",
+    "privacy": "Ee phone-ilo browser-ilo mathram save cheyyunnu. Evideyum ayakkilla.",
+    "placeholder": "Manassil ullathu allenkil ayakkathirunna message ivide ezhuthu...",
+    "empty": "Notes onnum illa. Venamenkil mukalil ezhuthi save cheyyu.",
+    "deleteOne": "Delete",
+    "deleteAll": "Ellam delete cheyyu",
+    "confirmDeleteAll": "Save cheytha ella notes-um ee browser-il ninnu delete cheyyano?"
+  },
+  "help": {
+    "now": "Ippol sahayam venamo?",
+    "intro": "Manassinu valiya bharam thonniyal ippol thanne aarodenkilum samsarikku.",
+    "call": "Call {{number}}",
+    "alt": "Vere number: {{alt}}",
+    "lastChecked": "Numbers check cheythathu: {{date}}",
+    "privacyTitle": "Ninte privacy",
+    "privacyBody": "Rewrite, Cool, Support, Decide, Recover ennivayil ezhuthunnathu nammal save cheyyilla. Journal ee browser-il mathram irikkum.",
+    "comfortTitle": "Ente aashwasam tharunna aalukal",
+    "comfortSubtitle": "Viswasam ulla friends-inteyo veettukarudeyo contact ivide save cheyyu (ee browser-il mathram irikkum).",
+    "comfortName": "Peru",
+    "comfortNamePlaceholder": "Udaaharanam: Amma allenkil Rahul",
+    "comfortPhone": "Phone number",
+    "comfortPhonePlaceholder": "+91 98...",
+    "comfortInsta": "Instagram ID",
+    "comfortInstaPlaceholder": "@username",
+    "comfortEmail": "Email ID",
+    "comfortEmailPlaceholder": "friend@example.com",
+    "comfortAdd": "Add cheyyu",
+    "comfortEmpty": "Ithu vare aareyum add cheythittilla. Viswasam ulla oralude details mukalil add cheyyu.",
+    "comfortError": "Perum, phone / Instagram ID / email-il onnenkilum kodukku.",
+    "comfortCall": "Call",
+    "comfortInstaBtn": "Instagram",
+    "comfortMailBtn": "Email",
+    "comfortRemove": "Remove"
+  },
+  "common": {
+    "copy": "Copy cheyyu",
+    "save": "Save cheyyu",
+    "cancel": "Venda"
+  },
+  "pause": {
+    "button": "10 minute wait cheyyu",
+    "label": "Wait timer"
+  },
+  "unsent": {
+    "title": "Ivide ezhuthu. Ayakkanda."
+  },
+  "task": {
+    "done": "Njan cheythu",
+    "tried": "Njan nokki",
+    "skip": "Innu pattilla"
+  },
+  "error": {
+    "generic": "Entho thettu patti. Onnukoodi try cheyyu.",
+    "emptyInput": "Aadyam kurachu vaakkukal type cheyyu.",
+    "rateLimited": "Kooduthal thavana try cheythu. Oru minute kazhinju nokku."
+  },
+  "auth": {
+    "loginTab": "Log in",
+    "signupTab": "Sign up",
+    "welcomeTitle": "Shanthamayi samsarikkam, nannaayi chinthikkam.",
+    "welcomeSub": "Ninte daily streak save cheyyan email vechu log in cheyyu, allenkil account illathe thudangu.",
+    "nameLabel": "Peru (optional)",
+    "namePlaceholder": "Udaaharanam: Anu",
+    "emailLabel": "Email address",
+    "emailPlaceholder": "you@example.com",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "Kuranyathu 6 aksharangal",
+    "loginBtn": "Email vechu log in cheyyu",
+    "signupBtn": "Puthiya account thudangu",
+    "guestBtn": "Account illathe thudangam",
+    "orDivider": "allenkil",
+    "signedInAs": "{{name}} aayi log in cheythu",
+    "guestBadge": "Guest mode",
+    "signOut": "Log out",
+    "signIn": "Log in",
+    "featuresTitle": "App-il enthokke undu",
+    "features": [
+      {
+        "title": "Nannayi parayam",
+        "desc": "Deshya message thanuppikkam, boss-ino veettukarkko friend-ino nalla reethiyil ezhutham."
+      },
+      {
+        "title": "Manassinu aashwasam",
+        "desc": "10-minute Pause Ring vechu wait cheyyam, ayakkanda box-il ezhutham, 7-day path nokkam."
+      },
+      {
+        "title": "Nannayi cheyyam",
+        "desc": "Valiya karyam cheyyunnathinu munpu 4 chodyangal nokkam, thettu pattiyal sheriyaakkam."
+      }
+    ],
+    "errors": {
+      "email_exists": "Ee email-il account undu. Log in cheythu nokku.",
+      "invalid_credentials": "Email allenkil password thettanu. Onnukoodi nokku.",
+      "invalid_email": "Shariyaya email address kodukku.",
+      "short_password": "Password-il kuranyathu 6 aksharangal venam."
+    }
+  }
+}
